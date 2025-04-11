@@ -1,3 +1,5 @@
+FORMATTING ISSUE BEING RESOLVED
+
 
 # Comprehensive Azure Authentication and Phishing Prevention Strategy (Updated)
 
