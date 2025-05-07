@@ -88,20 +88,47 @@ This guide covers troubleshooting for Windows Hello for Business (WHfB) on Windo
 
 ---
 
-## References
+### References
 
-\[1] security/identity-protection/hello-for-business/hello-deployment-issues
-\[2] troubleshoot/windows-client/user-profiles-and-logon/retrieve-certificate-to-troubleshoot-windows-hello-for-business
-\[3] troubleshoot/windows-server/support-tools/script-to-view-msds-keycredentiallink-attribute-value
-\[4] security/identity-protection/hello-for-business/deploy/on-premises-cert-trust-enroll
-\[5] intune/intune-service/protect/windows-hello
-\[6] Windows Client Q\&A (TPM requirements)
-\[7] Windows Client Q\&A (GPO settings)
-\[8] Windows Client Q\&A (Cloud Trust)
-\[9] troubleshoot/windows-client/user-profiles-and-logon/event-id-300
-\[10] troubleshoot/windows-client/user-profiles-and-logon/windows-hello-errors-during-pin-creation
-\[11] security/hardware-security/tpm/initialize-and-configure-ownership-of-the-tpm
-\[12] KB4593226 (WS2016 update)
-\[13] KB4592440 (WS2019 update)
-\[14] Active Directory Federation Services diagnostics
+1. **Windows Hello for Business known deployment issues**
+   [https://learn.microsoft.com/en-us/windows/security/identity-protection/hello-for-business/hello-deployment-issues](https://learn.microsoft.com/en-us/windows/security/identity-protection/hello-for-business/hello-deployment-issues)
+
+2. **Retrieve certificate to troubleshoot Windows Hello for Business logon failures**
+   [https://learn.microsoft.com/en-us/troubleshoot/windows-client/user-profiles-and-logon/retrieve-certificate-to-troubleshoot-windows-hello-for-business](https://learn.microsoft.com/en-us/troubleshoot/windows-client/user-profiles-and-logon/retrieve-certificate-to-troubleshoot-windows-hello-for-business)
+
+3. **Scripts: View the certificate information in the msDS-KeyCredentialLink attribute**
+   [https://learn.microsoft.com/en-us/troubleshoot/windows-server/support-tools/script-to-view-msds-keycredentiallink-attribute-value](https://learn.microsoft.com/en-us/troubleshoot/windows-server/support-tools/script-to-view-msds-keycredentiallink-attribute-value)
+
+4. **Configure and enroll in Windows Hello for Business (on-premises certificate trust)**
+   [https://learn.microsoft.com/en-us/windows/security/identity-protection/hello-for-business/deploy/on-premises-cert-trust](https://learn.microsoft.com/en-us/windows/security/identity-protection/hello-for-business/deploy/on-premises-cert-trust)
+
+5. **Configure Windows Hello for Business on devices (Intune)**
+   [https://learn.microsoft.com/en-us/intune/intune-service/protect/windows-hello](https://learn.microsoft.com/en-us/intune/intune-service/protect/windows-hello)
+
+6. **TPM needed for Windows Hello/Windows Hello for Business, or not**
+   [https://learn.microsoft.com/en-us/answers/questions/452782/tpm-needed-for-windows-hello-windows-hello-for-bus](https://learn.microsoft.com/en-us/answers/questions/452782/tpm-needed-for-windows-hello-windows-hello-for-bus)
+
+7. **Windows Hello for Business policy settings (Group Policy)**
+   [https://learn.microsoft.com/en-us/windows/security/identity-protection/hello-for-business/policy-settings](https://learn.microsoft.com/en-us/windows/security/identity-protection/hello-for-business/policy-settings)
+
+8. **Intermittent issue signing into Windows Hello For Business using Cloud Trust**
+   [https://learn.microsoft.com/en-us/answers/questions/2029516/intermittent-issue-signing-into-windows-hello-for](https://learn.microsoft.com/en-us/answers/questions/2029516/intermittent-issue-signing-into-windows-hello-for)
+
+9. **Event ID 300 – Windows Hello successfully created**
+   [https://learn.microsoft.com/en-us/previous-versions/troubleshoot/windows-client/event-id-300-windows-hello-successfully-created-in-windows-10](https://learn.microsoft.com/en-us/previous-versions/troubleshoot/windows-client/event-id-300-windows-hello-successfully-created-in-windows-10)
+
+10. **Windows Hello errors during PIN creation**
+    [https://learn.microsoft.com/en-us/windows/security/identity-protection/hello-for-business/hello-errors-during-pin-creation](https://learn.microsoft.com/en-us/windows/security/identity-protection/hello-for-business/hello-errors-during-pin-creation)
+
+11. **Troubleshoot the TPM**
+    [https://learn.microsoft.com/en-us/windows/security/hardware-security/tpm/initialize-and-configure-ownership-of-the-tpm](https://learn.microsoft.com/en-us/windows/security/hardware-security/tpm/initialize-and-configure-ownership-of-the-tpm)
+
+12. **December 8, 2020—KB4593226 (OS Build 14393.4104) for Windows Server 2016**
+    [https://support.microsoft.com/en-us/topic/december-8-2020-kb4593226-os-build-14393-4104-expired-240c858e-ae0a-a106-0b8f-a05845c9c4bf](https://support.microsoft.com/en-us/topic/december-8-2020-kb4593226-os-build-14393-4104-expired-240c858e-ae0a-a106-0b8f-a05845c9c4bf)
+
+13. **December 8, 2020—KB4592440 (OS Build 17763.1637) for Windows Server 2019**
+    [https://support.microsoft.com/en-us/topic/december-8-2020-kb4592440-os-build-17763-1637-expired-9181daf2-e180-b711-162f-b0d1a8d38dd9](https://support.microsoft.com/en-us/topic/december-8-2020-kb4592440-os-build-17763-1637-expired-9181daf2-e180-b711-162f-b0d1a8d38dd9)
+
+14. **Troubleshoot Active Directory Federation Services with events and logging**
+    [https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/troubleshooting/ad-fs-tshoot-logging](https://learn.microsoft.com/en-us/windows-server/identity/ad-fs/troubleshooting/ad-fs-tshoot-logging)
 
