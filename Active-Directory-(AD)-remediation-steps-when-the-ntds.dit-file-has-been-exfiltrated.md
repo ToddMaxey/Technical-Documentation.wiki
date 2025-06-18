@@ -3,26 +3,21 @@
   
 
 **Part I: Single-Domain Forest Scenario** 
-
 ========================================= 
 
   
 
 1. Overview of a Single-Domain Forest 
-
 ------------------------------------- 
 
-  
 
 A **single-domain forest** encloses all accounts, groups, and resources within one domain. An exfiltrated **ntds.dit** means attackers can access _every_ credential in that domain, from standard users to Domain Administrators. 
 
-  
 
 2. Immediate Remediation Priorities 
 
 ----------------------------------- 
 
-  
 
 ### 2.1 Reset All Passwords 
 
