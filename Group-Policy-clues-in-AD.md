@@ -38,7 +38,7 @@ For examples of how to use this command, see Examples below.
 
 `repadmin /showobjmeta [DSA_LIST] <Object DN> [/nocache] [/linked]` 
 
-##Parameters 
+## Parameters 
 
 Parameter Description 
 
@@ -50,9 +50,9 @@ Parameter Description
 
 `/linked` Displays the metadata for linked attributes, such as the member attribute of a security group object. This parameter is valid only if the forest functional level is Windows Server 2003. 
 
-##TABLE 1 
+## TABLE 1 
 
-##Examples 
+## Examples 
 
 The following example targets all domain controllers that have a name prefixed with the string "dst" (such as dst-01, dst-02, and so on) and requests the replication metadata for an object by specifying the distinguished name. It should not be necessary to review the replication metadata from all the DC's just one should suffice instead of a wildcard. 
 
