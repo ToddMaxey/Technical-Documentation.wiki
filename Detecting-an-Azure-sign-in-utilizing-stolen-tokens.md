@@ -191,9 +191,6 @@ SigninLogs
 
 6. Unusual user agent: 
 
-
-```kusto 
-
 Known suspicious user agent. The string value Detecting token replay attacks in Azure user sign-ins can be a challenging task because the attacker uses a valid token to gain unauthorized access. However, you can look for specific patterns or anomalies in the user's sign-in logs that might indicate a token replay attack. Some of these markers include: 
 
 Unusual sign-in locations: If a user is signing in from a location that is not typical for them, it could indicate a token replay attack. You can set up risk-based policies in Azure Active Directory to detect and block sign-ins from unfamiliar locations. 
