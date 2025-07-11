@@ -15,7 +15,7 @@ Comprehensive overview of **mineral wool batts** and **exterior mineral wool boa
 ## Mineral Wool Batts
 
 ![Mineral Wool Batts 1](https://tse4.mm.bing.net/th/id/OIP.tViPgtIN7pTsJtQ9HEajLQHaE7?w=315&h=315&c=7)
-![Mineral Wool Batts 2](images/mineral_wool_batt_2.jpg)
+![Mineral Wool Batts 2](https://tse4.mm.bing.net/th/id/OIP.raQhz7cXJDlMlhIFZ9WyGwHaHa?w=474&h=474&c=7)
 
 ### What Are Mineral Wool Batts?  
 Mineral wool batts (also called rock wool or stone wool batts) are flexible mats of spun mineral fibers bound with a thermosetting binder. They are designed to friction-fit between wall studs, ceiling joists, or floor joists.
@@ -47,8 +47,8 @@ Mineral wool batts (also called rock wool or stone wool batts) are flexible mats
 
 ## Exterior Mineral Wool Boards
 
-![Mineral Wool Boards 1](images/mineral_wool_board_1.jpg)
-![Mineral Wool Boards 2](images/mineral_wool_board_2.jpg)
+![Mineral Wool Boards 1](https://tse4.mm.bing.net/th/id/OIP.-luf5SGsW-QRromm2NvPZwHaHa?w=474&h=474&c=7)
+![Mineral Wool Boards 2](https://tse2.mm.bing.net/th/id/OIP.qPY5dp8mzRYeZmZKX4MBkQHaHa?w=474&h=474&c=7)
 
 ### What Are Mineral Wool Boards?  
 Rigid boards made of mineral wool fibers, used as continuous insulation on the exterior face of wall sheathing to eliminate thermal bridging and protect framing.
